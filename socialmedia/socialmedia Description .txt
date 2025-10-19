@@ -1,0 +1,28 @@
+Social Media Website:
+
+Creating a social media website using Django involves implementing a robust set of features that cater to user engagement and interaction. 
+The project begins with fundamental functionalities such as user signup and login, enabling users to establish their digital identity.
+ Profile creation and editing functionalities, encompassing details like username, bio, and profile picture, enhance personalization. 
+The inspiration for this project stems from the desire to emulate the social connectivity and self-expression offered by popular platforms.
+ Implementing a follower system facilitates a dynamic social experience by enabling users to stay connected with each other. 
+The development extends to the creation of a personalized feed, allowing users to stay updated with posts from followed accounts. 
+The integration of features like liking and unliking posts, as well as the ability to upload pictures with captions, contributes to an enriched user experience. 
+Advanced functionalities like user search, comments, and direct messaging are the natural progression, fostering a comprehensive social ecosystem. 
+Throughout this project, the goal is to encapsulate the essence of a modern social media platform while providing users with intuitive and feature-rich interactions.
+
+
+Credits & Inspiration:
+"This project is inspired by "YouTube videos":
+ Python Django Web Framework - Full Course for Beginners, 
+Build a Social Media App with Django – Python Web Framework Tutorial 
+to their innovative features, and acknowledges the invaluable insights from the Django community and open-source projects."
+
+
+Prototypes:
+
+Socialmedia  Mobile Mode:
+https://www.figma.com/proto/VDnJKjQxF8ANZ3XlGcNl3b/Socialmedia?page-id=0%3A1&type=design&node-id=115-138&viewport=904%2C847%2C0.19&t=WhZg2r1klDYAEAL4-1&scaling=min-zoom&starting-point-node-id=115%3A138&show-proto-sidebar=1&mode=design
+
+Socialmedia  Desktop Mode:
+https://www.figma.com/proto/TSxkib8IgSLg46n5mZusQM/Untitled?page-id=0%3A1&type=design&node-id=2-72&viewport=-39%2C371%2C0.09&t=6dxO1tkarAp9es4s-1&scaling=min-zoom&mode=design
+
